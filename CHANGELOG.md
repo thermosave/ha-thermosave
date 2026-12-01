@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-01
+
 ### Fixed
 
 - Water heater operation modes now show as Auto, Heat now and Away
@@ -44,5 +46,6 @@ First release of the ThermoSave integration for Home Assistant.
   Python packages are installed.
 - ThermoSave brand icon and logo.
 
-[Unreleased]: https://github.com/thermosave/ha-thermosave/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/thermosave/ha-thermosave/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/thermosave/ha-thermosave/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/thermosave/ha-thermosave/releases/tag/v1.0.0
