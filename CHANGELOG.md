@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Water heater operation modes now show as Auto, Heat now and Away
+  everywhere in the Home Assistant UI, including the operation mode
+  attribute and the automation trigger and condition pickers, instead of the
+  generic Eco, Performance and Off labels.
+
 ## [1.0.0] - 2026-11-20
 
 First release of the ThermoSave integration for Home Assistant.

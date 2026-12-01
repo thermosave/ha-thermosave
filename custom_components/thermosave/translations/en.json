@@ -79,6 +79,15 @@
           "eco": "Auto",
           "off": "Away",
           "performance": "Heat now"
+        },
+        "state_attributes": {
+          "operation_mode": {
+            "state": {
+              "eco": "Auto",
+              "off": "Away",
+              "performance": "Heat now"
+            }
+          }
         }
       }
     }
